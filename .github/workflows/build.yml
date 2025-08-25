@@ -70,7 +70,7 @@ jobs:
 
     steps:
       - name: Check Out Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Microsoft Build Engine
         uses: microsoft/setup-msbuild@v2
