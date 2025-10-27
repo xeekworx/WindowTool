@@ -107,7 +107,7 @@ jobs:
 
       - name: Upload Artifacts
         if: github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ${{ env.PLATFORM }}-artifact
           path: ${{ env.OUTPUT_DIR }}${{ env.PLATFORM }}/
